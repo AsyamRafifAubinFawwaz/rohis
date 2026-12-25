@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="resources/assets/logo_rohis.png" alt="Logo ROHIS SMKN 8 Jember" width="180" />
+<img src="favicon/logo-rohis.webp" alt="Logo ROHIS SMKN 8 Jember" width="180" />
 
 # 🕌 ROHIS SMKN 8 JEMBER
 
