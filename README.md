@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="favicon/logo-rohis.webp" alt="Logo ROHIS SMKN 8 Jember" width="180" />
+<img src="public/favicon/logo-rohis.webp" alt="Logo ROHIS SMKN 8 Jember" width="180" />
 
 # 🕌 ROHIS SMKN 8 JEMBER
 
@@ -24,7 +24,6 @@ Platform web resmi untuk memperkenalkan profil organisasi, mempublikasikan artik
 - [Alur Kerja Sistem](#alur-kerja-sistem)
 - [Fitur Utama Berdasarkan Peran](#fitur-utama-berdasarkan-peran)
 - [Fitur Unggulan Lainnya](#fitur-unggulan-lainnya)
-- [Tim Pengembang](#tim-pengembang)
 - [Arsitektur & Struktur Proyek](#arsitektur--struktur-proyek)
 - [Tech Stack & Persyaratan Sistem](#tech-stack--persyaratan-sistem)
 - [Panduan Instalasi & Setup Lokal](#panduan-instalasi--setup-lokal)
@@ -127,30 +126,6 @@ flowchart TD
 - ⚡ **Caching & AJAX Partial Loading** — Daftar artikel publik menggunakan `Cache::remember` dan pemuatan partial grid via AJAX untuk mempercepat respons filter dan pencarian.
 - 🗂️ **Storage Fallback Route** — Menyediakan route fallback `storage/{path}` untuk memastikan file di `storage/app/public` tetap dapat diakses dengan baik.
 - 🧩 **UI Modern & Dark Mode** — Panel admin dibangun dengan Tailwind CSS v4 dan Preline UI yang responsif serta mendukung mode terang/gelap.
-
----
-
-## Tim Pengembang
-
-<!-- Sesuaikan nama, role, dan tautan GitHub sesuai tim kamu -->
-<table align="center">
-  <tr>
-    <td align="center">
-      <a href="https://github.com/username1">
-        <img src="https://github.com/username1.png?size=100" width="90" alt="Nama Developer 1" /><br />
-        <sub><b>Nama Developer 1</b></sub>
-      </a><br />
-      <sub>Role</sub>
-    </td>
-    <td align="center">
-      <a href="https://github.com/username2">
-        <img src="https://github.com/username2.png?size=100" width="90" alt="Nama Developer 2" /><br />
-        <sub><b>Nama Developer 2</b></sub>
-      </a><br />
-      <sub>Role</sub>
-    </td>
-  </tr>
-</table>
 
 ---
 
